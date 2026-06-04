@@ -1,0 +1,113 @@
+06-04 14:51:38.299 21189 21208 I TestRunner: started: toolbarIsVisible(com.systemmonitor.MainActivityTest)
+06-04 14:51:38.309 21189 21208 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+06-04 14:51:38.348   742   881 D SplashScreenView: Build android.window.SplashScreenView{b416601 V.E...... ......ID 0,0-0,0}
+06-04 14:51:38.348   742   881 D SplashScreenView: Icon: view: null drawable: null size: 0
+06-04 14:51:38.348   742   881 D SplashScreenView: Branding: view: android.view.View{db2eca6 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+06-04 14:51:38.377   374   374 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+06-04 14:51:38.399   742   908 E OpenGLRenderer: Unable to match the desired swap behavior.
+06-04 14:51:38.536 21189 21189 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+06-04 14:51:38.548 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@cca9963 in: PRE_ON_CREATE
+06-04 14:51:38.549 21189 21189 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+06-04 14:51:38.583 21189 21214 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+06-04 14:51:38.585 21189 21214 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+06-04 14:51:38.587 21189 21214 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+06-04 14:51:38.626 21189 21189 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10202; state: ENABLED
+06-04 14:51:38.631 21189 21189 W emmonitor.debug: Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (unsupported, reflection, allowed)
+06-04 14:51:38.637 21189 21189 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10202; state: ENABLED
+06-04 14:51:38.729 21189 21189 W emmonitor.debug: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+06-04 14:51:38.880 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@cca9963 in: CREATED
+06-04 14:51:38.882 21189 21189 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.systemmonitor.ui.MainActivity@cca9963
+06-04 14:51:38.885 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@cca9963 in: STARTED
+06-04 14:51:38.888 21189 21189 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.systemmonitor.ui.MainActivity@cca9963
+06-04 14:51:38.893 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@cca9963 in: RESUMED
+06-04 14:51:38.893 21189 21189 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.systemmonitor.ui.MainActivity@cca9963
+06-04 14:51:38.898 21189 21189 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10202; state: DISABLED
+06-04 14:51:38.900 21189 21189 W OpenGLRenderer: Unknown dataspace 0
+06-04 14:51:39.061 21189 21211 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+06-04 14:51:39.065 21189 21211 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+06-04 14:51:39.131   132   132 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+06-04 14:51:39.133 21189 21211 I Gralloc4: mapper 4.x is not supported
+06-04 14:51:39.157  1525  2291 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+06-04 14:51:39.157  1525  2291 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+06-04 14:51:39.184   742   908 D EGL_emulation: app_time_stats: avg=792.81ms min=1.14ms max=3804.13ms count=5
+06-04 14:51:39.208 21189 21211 E OpenGLRenderer: Unable to match the desired swap behavior.
+06-04 14:51:39.435   523   542 W ziparchive: Unable to open '/data/app/~~rY5vrIrsv7lufA7F8hsr8w==/com.systemmonitor.debug-EQV5a92cHfPTS-tHBI1iJQ==/base.dm': No such file or directory
+06-04 14:51:39.436   523   542 I ActivityTaskManager: Displayed com.systemmonitor.debug/com.systemmonitor.ui.MainActivity for user 0: +1s122ms
+06-04 14:51:39.508 21189 21189 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+06-04 14:51:39.571 21072 21073 I AidlLazyServiceRegistrar: Process has 0 (of 1 available) client(s) in use after notification artd has clients: 0
+06-04 14:51:39.571 21072 21073 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+06-04 14:51:39.571 21072 21073 I AidlLazyServiceRegistrar: Unregistered all clients and exiting
+06-04 14:51:39.610   742   742 W ndroid.systemui: Long monitor contention with owner SysUiBg (887) at boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long)(MessageQueue.java:600) waiters=0 in android.os.Message android.os.MessageQueue.next() for 222ms
+06-04 14:51:39.639   523  1766 I ImeTracker: com.systemmonitor.debug:2d758b15: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+06-04 14:51:39.639   523  1766 I ImeTracker: com.systemmonitor.debug:2d758b15: onCancelled at PHASE_SERVER_SHOULD_HIDE
+06-04 14:51:39.647  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+06-04 14:51:39.650  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+06-04 14:51:39.650  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.systemmonitor.debug fieldId=0 fieldName=null extras=null}, false)
+06-04 14:51:39.651  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+06-04 14:51:39.651  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+06-04 14:51:39.679  1160  2618 I FontLog : Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+06-04 14:51:39.682  1160  2618 I FontLog : Query [emojicompat-emoji-font] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+06-04 14:51:39.762  1160  2618 I FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+06-04 14:51:39.797  1160  2618 I FontLog : Pulling font file for id = 90, cache size = 5 [CONTEXT service_id=132 ]
+06-04 14:51:39.797   742   880 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@43bb400
+06-04 14:51:39.798   523   804 W InputManager-JNI: Input channel object '72d3133 Splash Screen com.systemmonitor.debug (client)' was disposed without first being removed with the input manager!
+06-04 14:51:39.837  1525  2291 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+06-04 14:51:39.842  1525  2291 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+06-04 14:51:39.856  1160  2618 I FontLog : Pulling font file for id = 90, cache size = 5 [CONTEXT service_id=132 ]
+06-04 14:51:39.857  1017  1106 I ImeTracker: com.google.android.apps.nexuslauncher:53c64122: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+06-04 14:51:39.858  1017  1106 I ImeTracker: com.google.android.apps.nexuslauncher:53c64122: onFailed at PHASE_CLIENT_VIEW_SERVED
+06-04 14:51:39.862  1017  1826 D OneSearchSuggestProvider: Shut down the binder channel
+06-04 14:51:39.869  1017 19745 I IPCThreadState: oneway function results for code 2 on binder at 0xb400007d14377b30 will be dropped but finished with status UNKNOWN_TRANSACTION
+06-04 14:51:39.902   742   887 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+06-04 14:51:39.936   742   887 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+06-04 14:51:40.064 21189 21208 W FileTestStorage: Output properties is not supported.
+06-04 14:51:40.069 21189 21208 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+06-04 14:51:40.072 21189 21208 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10202; state: ENABLED
+06-04 14:51:40.073 21189 21208 D EventInjectionStrategy: Creating injection strategy with input manager.
+06-04 14:51:40.075 21189 21208 W emmonitor.debug: Accessing hidden method Landroid/hardware/input/InputManager;->getInstance()Landroid/hardware/input/InputManager; (unsupported, reflection, allowed)
+06-04 14:51:40.078 21189 21208 W emmonitor.debug: Accessing hidden method Landroid/hardware/input/InputManager;->injectInputEvent(Landroid/view/InputEvent;I)Z (unsupported, reflection, allowed)
+06-04 14:51:40.080 21189 21208 W emmonitor.debug: Accessing hidden field Landroid/hardware/input/InputManager;->INJECT_INPUT_EVENT_MODE_WAIT_FOR_FINISH:I (unsupported, reflection, allowed)
+06-04 14:51:40.091   742   742 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+06-04 14:51:40.092   742   887 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+06-04 14:51:40.099 21189 21189 W emmonitor.debug: Accessing hidden method Landroid/os/MessageQueue;->next()Landroid/os/Message; (unsupported, reflection, allowed)
+06-04 14:51:40.100 21189 21189 W emmonitor.debug: Accessing hidden field Landroid/os/MessageQueue;->mMessages:Landroid/os/Message; (unsupported, reflection, allowed)
+06-04 14:51:40.100 21189 21189 W emmonitor.debug: Accessing hidden method Landroid/os/Message;->recycleUnchecked()V (unsupported, reflection, allowed)
+06-04 14:51:40.104 21189 21189 W emmonitor.debug: Accessing hidden method Landroid/view/WindowManagerGlobal;->getInstance()Landroid/view/WindowManagerGlobal; (unsupported, reflection, allowed)
+06-04 14:51:40.105 21189 21189 W emmonitor.debug: Accessing hidden field Landroid/view/WindowManagerGlobal;->mViews:Ljava/util/ArrayList; (unsupported, reflection, allowed)
+06-04 14:51:40.105 21189 21189 W emmonitor.debug: Accessing hidden field Landroid/view/WindowManagerGlobal;->mParams:Ljava/util/ArrayList; (unsupported, reflection, allowed)
+06-04 14:51:40.108 21189 21189 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <2131296758/com.systemmonitor.debug:id/toolbar>
+06-04 14:51:40.108   742   887 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+06-04 14:51:40.193   742   881 D SplashScreenView: Build android.window.SplashScreenView{f0b0a3c V.E...... ......ID 0,0-0,0}
+06-04 14:51:40.193   742   881 D SplashScreenView: Icon: view: null drawable: null size: 0
+06-04 14:51:40.193   742   881 D SplashScreenView: Branding: view: android.view.View{b39d3c5 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+06-04 14:51:40.214   742   908 D EGL_emulation: app_time_stats: avg=100.78ms min=11.81ms max=512.77ms count=10
+06-04 14:51:40.215 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@cca9963 in: PAUSED
+06-04 14:51:40.215 21189 21189 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.systemmonitor.ui.MainActivity@cca9963
+06-04 14:51:40.227   374   374 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+06-04 14:51:40.304   742   908 E OpenGLRenderer: Unable to match the desired swap behavior.
+06-04 14:51:40.427   319   319 D Zygote  : Forked child process 21229
+06-04 14:51:40.482 21229 21229 I itor.debug.test: Late-enabling -Xcheck:jni
+06-04 14:51:40.632 21229 21229 I itor.debug.test: Using CollectorTypeCC GC.
+06-04 14:51:40.681   393   408 I adbd    : jdwp connection from 21229
+06-04 14:51:40.770   742   908 D EGL_emulation: app_time_stats: avg=32051.01ms min=154.05ms max=63947.96ms count=2
+06-04 14:51:40.973 21229 21229 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10203; state: ENABLED
+06-04 14:51:40.975 21229 21229 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10203; state: ENABLED
+06-04 14:51:41.117 21229 21229 W ziparchive: Unable to open '/data/app/~~fqq-m037i0yEB6YNAKrByw==/com.systemmonitor.debug.test-QmOgkO4DMuPWwrXIGv_lZQ==/base.dm': No such file or directory
+06-04 14:51:41.117 21229 21229 W ziparchive: Unable to open '/data/app/~~fqq-m037i0yEB6YNAKrByw==/com.systemmonitor.debug.test-QmOgkO4DMuPWwrXIGv_lZQ==/base.dm': No such file or directory
+06-04 14:51:41.148 21229 21229 D nativeloader: Configuring clns-6 for other apk /data/app/~~fqq-m037i0yEB6YNAKrByw==/com.systemmonitor.debug.test-QmOgkO4DMuPWwrXIGv_lZQ==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~fqq-m037i0yEB6YNAKrByw==/com.systemmonitor.debug.test-QmOgkO4DMuPWwrXIGv_lZQ==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/com.systemmonitor.debug.test
+06-04 14:51:41.169 21229 21229 V GraphicsEnvironment: Currently set values for:
+06-04 14:51:41.169 21229 21229 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+06-04 14:51:41.169 21229 21229 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+06-04 14:51:41.170 21229 21229 V GraphicsEnvironment: ANGLE GameManagerService for com.systemmonitor.debug.test: false
+06-04 14:51:41.170 21229 21229 V GraphicsEnvironment: com.systemmonitor.debug.test is not listed in per-application setting
+06-04 14:51:41.170 21229 21229 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+06-04 14:51:41.263 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@cca9963 in: STOPPED
+06-04 14:51:41.265 21189 21189 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.systemmonitor.ui.MainActivity@cca9963
+06-04 14:51:41.271 21229 21229 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10203; state: DISABLED
+06-04 14:51:41.273 21229 21229 W OpenGLRenderer: Unknown dataspace 0
+06-04 14:51:41.290 21229 21246 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+06-04 14:51:41.310   374   374 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+06-04 14:51:41.312 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@cca9963 in: DESTROYED
+06-04 14:51:41.314 21189 21189 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+06-04 14:51:41.322 21229 21246 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+06-04 14:51:41.324 21189 21208 I TestRunner: finished: toolbarIsVisible(com.systemmonitor.MainActivityTest)

@@ -1,0 +1,170 @@
+[
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_ic_stop.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/ic_stop.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_ic_memory.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/ic_memory.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_ic_network.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/ic_network.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/menu_main_menu.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/menu/main_menu.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_progress_bar_styled.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/progress_bar_styled.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_ic_cpu.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/ic_cpu.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_ic_settings.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/layout_item_stat_row.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/layout/item_stat_row.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_ic_monitor.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/ic_monitor.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/layout_fragment_disk.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/layout/fragment_disk.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_ic_warning.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/ic_warning.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/xml_preferences.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/xml/preferences.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/layout_activity_settings.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/layout_fragment_dashboard.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/anim_fade_out.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/anim/fade_out.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/layout_fragment_cpu.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/layout/fragment_cpu.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/layout_fragment_memory.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/layout/fragment_memory.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/xml_network_security_config.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_ic_dashboard.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/color_tab_icon_selector.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/color/tab_icon_selector.xml"
+    },
+    {
+        "merged": "com.systemmonitor.app-debug-59:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.systemmonitor.app-main-61:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_ic_play.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/anim_slide_up.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/anim/slide_up.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/layout_activity_main.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/layout_layout_card_chart.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/layout/layout_card_chart.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/layout_fragment_network.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/layout/fragment_network.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/anim_fade_in.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/anim/fade_in.xml"
+    },
+    {
+        "merged": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-debug-59:/drawable_ic_disk.xml.flat",
+        "source": "/Users/nicolasgiavedoni/.gradle/daemon/9.3.1/com.systemmonitor.app-main-61:/drawable/ic_disk.xml"
+    }
+]

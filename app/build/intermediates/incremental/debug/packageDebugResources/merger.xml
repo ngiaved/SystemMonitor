@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res"><file name="ic_launcher" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/mipmap-mdpi/ic_launcher.png" qualifiers="mdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/mipmap-mdpi/ic_launcher_round.png" qualifiers="mdpi-v4" type="mipmap"/><file path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/values-v21/themes.xml" qualifiers="v21"><style name="Theme.SystemMonitor" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOnError">@color/colorOnError</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style></file><file name="fade_out" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/anim/fade_out.xml" qualifiers="" type="anim"/><file name="fade_in" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/anim/fade_in.xml" qualifiers="" type="anim"/><file name="slide_up" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/anim/slide_up.xml" qualifiers="" type="anim"/><file name="ic_launcher" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/mipmap-hdpi/ic_launcher.png" qualifiers="hdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/mipmap-hdpi/ic_launcher_round.png" qualifiers="hdpi-v4" type="mipmap"/><file name="ic_memory" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/ic_memory.xml" qualifiers="" type="drawable"/><file name="ic_network" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/ic_network.xml" qualifiers="" type="drawable"/><file name="ic_cpu" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/ic_cpu.xml" qualifiers="" type="drawable"/><file name="ic_stop" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/ic_stop.xml" qualifiers="" type="drawable"/><file name="ic_monitor" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/ic_monitor.xml" qualifiers="" type="drawable"/><file name="ic_launcher_foreground" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/ic_launcher_foreground.xml" qualifiers="" type="drawable"/><file name="ic_disk" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/ic_disk.xml" qualifiers="" type="drawable"/><file name="ic_settings" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/ic_settings.xml" qualifiers="" type="drawable"/><file name="ic_dashboard" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/ic_dashboard.xml" qualifiers="" type="drawable"/><file name="progress_bar_styled" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/progress_bar_styled.xml" qualifiers="" type="drawable"/><file name="ic_play" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/ic_play.xml" qualifiers="" type="drawable"/><file name="ic_warning" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/ic_warning.xml" qualifiers="" type="drawable"/><file name="ic_launcher_background" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/drawable/ic_launcher_background.xml" qualifiers="" type="drawable"/><file name="ic_launcher" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" qualifiers="xxxhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png" qualifiers="xxxhdpi-v4" type="mipmap"/><file name="fragment_memory" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/layout/fragment_memory.xml" qualifiers="" type="layout"/><file name="item_stat_row" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/layout/item_stat_row.xml" qualifiers="" type="layout"/><file name="fragment_dashboard" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/layout/fragment_dashboard.xml" qualifiers="" type="layout"/><file name="activity_settings" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/layout/activity_settings.xml" qualifiers="" type="layout"/><file name="layout_card_chart" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/layout/layout_card_chart.xml" qualifiers="" type="layout"/><file name="activity_main" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/layout/activity_main.xml" qualifiers="" type="layout"/><file name="fragment_network" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/layout/fragment_network.xml" qualifiers="" type="layout"/><file name="fragment_disk" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/layout/fragment_disk.xml" qualifiers="" type="layout"/><file name="fragment_cpu" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/layout/fragment_cpu.xml" qualifiers="" type="layout"/><file name="ic_launcher" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/mipmap-xxhdpi/ic_launcher.png" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png" qualifiers="xxhdpi-v4" type="mipmap"/><file name="tab_icon_selector" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/color/tab_icon_selector.xml" qualifiers="" type="color"/><file path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/values-night/themes.xml" qualifiers="night-v8"><style name="Theme.SystemMonitor" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOnError">@color/colorOnError</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style></file><file path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/values/colors.xml" qualifiers=""><color name="background">#FF0D1117</color><color name="surface">#FF161B22</color><color name="surface_variant">#FF21262D</color><color name="on_surface">#FFEAEEF4</color><color name="on_surface_variant">#FF8B949E</color><color name="chart_cpu">#FFFF7B72</color><color name="chart_ram">#FF79C0FF</color><color name="chart_disk">#FFFFA657</color><color name="chart_rx">#FF56D364</color><color name="chart_tx">#FFD2A8FF</color><color name="accent_cyan">#FF58A6FF</color><color name="accent_green">#FF3FB950</color><color name="usage_low">#FF3FB950</color><color name="usage_medium">#FFFFA657</color><color name="usage_high">#FFFF7B72</color><color name="usage_critical">#FFFF4444</color><color name="colorPrimary">#FF161B22</color><color name="colorPrimaryVariant">#FF0D1117</color><color name="colorOnPrimary">#FFEAEEF4</color><color name="colorSecondary">#FF58A6FF</color><color name="colorOnSecondary">#FF0D1117</color><color name="colorSurface">#FF161B22</color><color name="colorOnSurface">#FFEAEEF4</color><color name="colorError">#FFFF4444</color><color name="colorOnError">#FFFFFFFF</color></file><file path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/values/dimens.xml" qualifiers=""><dimen name="spacing_xs">4dp</dimen><dimen name="spacing_sm">8dp</dimen><dimen name="spacing_md">12dp</dimen><dimen name="spacing_lg">16dp</dimen><dimen name="spacing_xl">24dp</dimen><dimen name="card_corner_radius">12dp</dimen><dimen name="card_elevation">4dp</dimen><dimen name="progress_height_thin">6dp</dimen><dimen name="progress_height_normal">10dp</dimen><dimen name="chart_height_small">160dp</dimen><dimen name="chart_height_normal">200dp</dimen><dimen name="chart_height_large">240dp</dimen><dimen name="pie_chart_size">160dp</dimen><dimen name="text_caption">11sp</dimen><dimen name="text_body">13sp</dimen><dimen name="text_body_large">16sp</dimen><dimen name="text_headline">20sp</dimen><dimen name="text_display_sm">28sp</dimen><dimen name="text_display_md">36sp</dimen><dimen name="text_display_lg">48sp</dimen></file><file path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/values/themes.xml" qualifiers=""><style name="Theme.SystemMonitor" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOnError">@color/colorOnError</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style></file><file path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/values/arrays.xml" qualifiers=""><string-array name="interval_entries">
+        <item>1 segundo</item>
+        <item>2 segundos (recomendado)</item>
+        <item>5 segundos</item>
+        <item>10 segundos</item>
+        <item>30 segundos</item>
+        <item>60 segundos</item>
+    </string-array><string-array name="interval_values">
+        <item>1000</item>
+        <item>2000</item>
+        <item>5000</item>
+        <item>10000</item>
+        <item>30000</item>
+        <item>60000</item>
+    </string-array></file><file path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/values/styles.xml" qualifiers=""><style name="Widget.SystemMonitor.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+    </style><style name="TextAppearance.SystemMonitor.Caption">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/on_surface_variant</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style><style name="TextAppearance.SystemMonitor.Body">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/on_surface_variant</item>
+    </style><style name="TextAppearance.SystemMonitor.BodyBold">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="android:textStyle">bold</item>
+    </style><style name="TextAppearance.SystemMonitor.Headline">
+        <item name="android:textSize">@dimen/text_headline</item>
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="android:textStyle">bold</item>
+    </style><style name="TextAppearance.SystemMonitor.Display.CPU">
+        <item name="android:textSize">@dimen/text_display_lg</item>
+        <item name="android:textColor">@color/chart_cpu</item>
+        <item name="android:textStyle">bold</item>
+    </style><style name="TextAppearance.SystemMonitor.Display.RAM">
+        <item name="android:textSize">@dimen/text_display_md</item>
+        <item name="android:textColor">@color/chart_ram</item>
+        <item name="android:textStyle">bold</item>
+    </style><style name="TextAppearance.SystemMonitor.Display.Disk">
+        <item name="android:textSize">@dimen/text_display_sm</item>
+        <item name="android:textColor">@color/chart_disk</item>
+        <item name="android:textStyle">bold</item>
+    </style><style name="TextAppearance.SystemMonitor.Speed.RX">
+        <item name="android:textSize">@dimen/text_headline</item>
+        <item name="android:textColor">@color/chart_rx</item>
+        <item name="android:textStyle">bold</item>
+    </style><style name="TextAppearance.SystemMonitor.Speed.TX">
+        <item name="android:textSize">@dimen/text_headline</item>
+        <item name="android:textColor">@color/chart_tx</item>
+        <item name="android:textStyle">bold</item>
+    </style><style name="Widget.SystemMonitor.ProgressBar" parent="Widget.AppCompat.ProgressBar.Horizontal">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/progress_height_normal</item>
+        <item name="android:max">100</item>
+        <item name="android:progressBackgroundTint">@color/surface_variant</item>
+    </style><style name="Widget.SystemMonitor" parent="android:Widget"/><style name="TextAppearance.SystemMonitor.Speed" parent="TextAppearance.SystemMonitor"/><style name="TextAppearance.SystemMonitor.Display" parent="TextAppearance.SystemMonitor"/><style name="TextAppearance.SystemMonitor" parent="TextAppearance.AppCompat"/></file><file path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/values/strings.xml" qualifiers=""><string name="app_name">System Monitor</string><string name="settings">Configuración</string><string name="tab_dashboard">Panel</string><string name="tab_cpu">CPU</string><string name="tab_memory">RAM</string><string name="tab_disk">Disco</string><string name="tab_network">Red</string><string name="action_settings">Ajustes</string><string name="action_toggle">Iniciar/Detener</string><string name="notif_channel_name">Monitor del Sistema</string><string name="notif_channel_desc">Monitoreo continuo de recursos del sistema</string><string name="pref_interval_title">Intervalo de muestreo</string><string name="pref_interval_summary">Cada cuánto tiempo se actualiza la información</string><string name="pref_boot_title">Iniciar al arrancar</string><string name="pref_boot_summary">Iniciar el monitoreo automáticamente al encender el dispositivo</string><string name="pref_theme_title">Tema</string></file><file name="network_security_config" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/xml/network_security_config.xml" qualifiers="" type="xml"/><file name="preferences" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/xml/preferences.xml" qualifiers="" type="xml"/><file name="main_menu" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/menu/main_menu.xml" qualifiers="" type="menu"/><file name="ic_launcher" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/mipmap-xhdpi/ic_launcher.png" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher_round" path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" qualifiers="anydpi-v26" type="mipmap"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/build/generated/res/resValues/debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="/Users/nicolasgiavedoni/playground/SystemMonitor/app/build/generated/res/resValues/debug"/></dataSet><mergedItems/></merger>

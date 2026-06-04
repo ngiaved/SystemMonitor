@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Network security configuration.
+    The app does NOT make any network requests itself — TrafficStats reads
+    kernel counters. This file exists to satisfy best-practice completeness
+    and to ensure no cleartext traffic is allowed.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

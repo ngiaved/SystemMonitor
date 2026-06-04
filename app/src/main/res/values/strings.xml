@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">System Monitor</string>
+    <string name="settings">Configuración</string>
+    <string name="tab_dashboard">Panel</string>
+    <string name="tab_cpu">CPU</string>
+    <string name="tab_memory">RAM</string>
+    <string name="tab_disk">Disco</string>
+    <string name="tab_network">Red</string>
+    <string name="action_settings">Ajustes</string>
+    <string name="action_toggle">Iniciar/Detener</string>
+    <string name="notif_channel_name">Monitor del Sistema</string>
+    <string name="notif_channel_desc">Monitoreo continuo de recursos del sistema</string>
+    <string name="pref_interval_title">Intervalo de muestreo</string>
+    <string name="pref_interval_summary">Cada cuánto tiempo se actualiza la información</string>
+    <string name="pref_boot_title">Iniciar al arrancar</string>
+    <string name="pref_boot_summary">Iniciar el monitoreo automáticamente al encender el dispositivo</string>
+    <string name="pref_theme_title">Tema</string>
+</resources>

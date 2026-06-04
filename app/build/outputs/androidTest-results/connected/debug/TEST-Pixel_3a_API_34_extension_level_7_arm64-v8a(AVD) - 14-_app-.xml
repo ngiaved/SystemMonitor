@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="2" failures="0" errors="0" skipped="0" time="7.622" timestamp="2026-06-04T14:51:49" hostname="localhost">
+  <testsuite name="com.systemmonitor.MainActivityTest" tests="2" failures="0" errors="0" skipped="0" time="6.328" timestamp="2026-06-04T14:51:49" hostname="localhost">
+    <properties>
+      <property name="device" value="Pixel_3a_API_34_extension_level_7_arm64-v8a(AVD) - 14" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="toolbarIsVisible" classname="com.systemmonitor.MainActivityTest" time="3.066" />
+    <testcase name="activityLaunches" classname="com.systemmonitor.MainActivityTest" time="3.262" />
+  </testsuite>
+</testsuites>

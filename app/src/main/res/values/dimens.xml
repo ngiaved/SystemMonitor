@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+
+    <!-- Cards -->
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+
+    <!-- Progress bars -->
+    <dimen name="progress_height_thin">6dp</dimen>
+    <dimen name="progress_height_normal">10dp</dimen>
+
+    <!-- Charts -->
+    <dimen name="chart_height_small">160dp</dimen>
+    <dimen name="chart_height_normal">200dp</dimen>
+    <dimen name="chart_height_large">240dp</dimen>
+    <dimen name="pie_chart_size">160dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="text_caption">11sp</dimen>
+    <dimen name="text_body">13sp</dimen>
+    <dimen name="text_body_large">16sp</dimen>
+    <dimen name="text_headline">20sp</dimen>
+    <dimen name="text_display_sm">28sp</dimen>
+    <dimen name="text_display_md">36sp</dimen>
+    <dimen name="text_display_lg">48sp</dimen>
+</resources>

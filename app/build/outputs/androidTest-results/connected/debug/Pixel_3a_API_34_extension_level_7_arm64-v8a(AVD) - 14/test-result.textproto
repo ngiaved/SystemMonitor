@@ -1,0 +1,133 @@
+# proto-message: google.testing.platform.proto.api.core.TestSuiteResult
+# 2026-06-04T14:51:49.119388Z:
+test_suite_meta_data {
+  scheduled_test_case_count: 2
+  device {
+    id: "emulator-5554"
+    friendly_name: "primary"
+  }
+}
+test_status: PASSED
+test_result {
+  test_case {
+    test_class: "MainActivityTest"
+    test_package: "com.systemmonitor"
+    test_method: "toolbarIsVisible"
+    start_time {
+      seconds: 1780584701
+      nanos: 459000000
+    }
+    end_time {
+      seconds: 1780584704
+      nanos: 494000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/nicolasgiavedoni/playground/SystemMonitor/app/build/outputs/androidTest-results/connected/debug/Pixel_3a_API_34_extension_level_7_arm64-v8a(AVD) - 14/logcat-com.systemmonitor.MainActivityTest-toolbarIsVisible.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/nicolasgiavedoni/playground/SystemMonitor/app/build/outputs/androidTest-results/connected/debug/Pixel_3a_API_34_extension_level_7_arm64-v8a(AVD) - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/nicolasgiavedoni/playground/SystemMonitor/app/build/outputs/androidTest-results/connected/debug/Pixel_3a_API_34_extension_level_7_arm64-v8a(AVD) - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/nicolasgiavedoni/playground/SystemMonitor/app/build/outputs/androidTest-results/connected/debug/Pixel_3a_API_34_extension_level_7_arm64-v8a(AVD) - 14/cpuinfo"
+    }
+  }
+}
+test_result {
+  test_case {
+    test_class: "MainActivityTest"
+    test_package: "com.systemmonitor"
+    test_method: "activityLaunches"
+    start_time {
+      seconds: 1780584704
+      nanos: 617000000
+    }
+    end_time {
+      seconds: 1780584707
+      nanos: 861000000
+    }
+    device {
+      id: "emulator-5554"
+      friendly_name: "primary"
+    }
+  }
+  test_status: PASSED
+  output_artifact {
+    label {
+      label: "logcat"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/nicolasgiavedoni/playground/SystemMonitor/app/build/outputs/androidTest-results/connected/debug/Pixel_3a_API_34_extension_level_7_arm64-v8a(AVD) - 14/logcat-com.systemmonitor.MainActivityTest-activityLaunches.txt"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/nicolasgiavedoni/playground/SystemMonitor/app/build/outputs/androidTest-results/connected/debug/Pixel_3a_API_34_extension_level_7_arm64-v8a(AVD) - 14/device-info.pb"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.meminfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/nicolasgiavedoni/playground/SystemMonitor/app/build/outputs/androidTest-results/connected/debug/Pixel_3a_API_34_extension_level_7_arm64-v8a(AVD) - 14/meminfo"
+    }
+  }
+  output_artifact {
+    label {
+      label: "device-info.cpuinfo"
+      namespace: "android"
+    }
+    source_path {
+      path: "/Users/nicolasgiavedoni/playground/SystemMonitor/app/build/outputs/androidTest-results/connected/debug/Pixel_3a_API_34_extension_level_7_arm64-v8a(AVD) - 14/cpuinfo"
+    }
+  }
+}
+output_artifact {
+  label {
+    label: "test-results.log"
+    namespace: "com.google.testing.platform.runtime.android.driver.AndroidInstrumentationDriver"
+  }
+  source_path {
+    path: "/Users/nicolasgiavedoni/playground/SystemMonitor/app/build/outputs/androidTest-results/connected/debug/Pixel_3a_API_34_extension_level_7_arm64-v8a(AVD) - 14/testlog/test-results.log"
+  }
+  type: TEST_DATA
+  mime_type: "text/plain"
+}

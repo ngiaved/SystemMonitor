@@ -1,0 +1,8 @@
+com.systemmonitor.app-pngs-0 /Users/nicolasgiavedoni/playground/SystemMonitor/app/build/generated/res/pngs/debug
+com.systemmonitor.app-resValues-1 /Users/nicolasgiavedoni/playground/SystemMonitor/app/build/generated/res/resValues/debug
+com.systemmonitor.app-updated_navigation_xml-2 /Users/nicolasgiavedoni/playground/SystemMonitor/app/build/generated/updated_navigation_xml/debug
+com.systemmonitor.app-packageDebugResources-3 /Users/nicolasgiavedoni/playground/SystemMonitor/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.systemmonitor.app-packageDebugResources-4 /Users/nicolasgiavedoni/playground/SystemMonitor/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.systemmonitor.app-debug-5 /Users/nicolasgiavedoni/playground/SystemMonitor/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.systemmonitor.app-debug-6 /Users/nicolasgiavedoni/playground/SystemMonitor/app/src/debug/res
+com.systemmonitor.app-main-7 /Users/nicolasgiavedoni/playground/SystemMonitor/app/src/main/res

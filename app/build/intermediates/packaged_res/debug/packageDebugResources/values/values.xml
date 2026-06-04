@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="interval_entries">
+        <item>1 segundo</item>
+        <item>2 segundos (recomendado)</item>
+        <item>5 segundos</item>
+        <item>10 segundos</item>
+        <item>30 segundos</item>
+        <item>60 segundos</item>
+    </string-array>
+    <string-array name="interval_values">
+        <item>1000</item>
+        <item>2000</item>
+        <item>5000</item>
+        <item>10000</item>
+        <item>30000</item>
+        <item>60000</item>
+    </string-array>
+    <color name="accent_cyan">#FF58A6FF</color>
+    <color name="accent_green">#FF3FB950</color>
+    <color name="background">#FF0D1117</color>
+    <color name="chart_cpu">#FFFF7B72</color>
+    <color name="chart_disk">#FFFFA657</color>
+    <color name="chart_ram">#FF79C0FF</color>
+    <color name="chart_rx">#FF56D364</color>
+    <color name="chart_tx">#FFD2A8FF</color>
+    <color name="colorError">#FFFF4444</color>
+    <color name="colorOnError">#FFFFFFFF</color>
+    <color name="colorOnPrimary">#FFEAEEF4</color>
+    <color name="colorOnSecondary">#FF0D1117</color>
+    <color name="colorOnSurface">#FFEAEEF4</color>
+    <color name="colorPrimary">#FF161B22</color>
+    <color name="colorPrimaryVariant">#FF0D1117</color>
+    <color name="colorSecondary">#FF58A6FF</color>
+    <color name="colorSurface">#FF161B22</color>
+    <color name="on_surface">#FFEAEEF4</color>
+    <color name="on_surface_variant">#FF8B949E</color>
+    <color name="surface">#FF161B22</color>
+    <color name="surface_variant">#FF21262D</color>
+    <color name="usage_critical">#FFFF4444</color>
+    <color name="usage_high">#FFFF7B72</color>
+    <color name="usage_low">#FF3FB950</color>
+    <color name="usage_medium">#FFFFA657</color>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="chart_height_large">240dp</dimen>
+    <dimen name="chart_height_normal">200dp</dimen>
+    <dimen name="chart_height_small">160dp</dimen>
+    <dimen name="pie_chart_size">160dp</dimen>
+    <dimen name="progress_height_normal">10dp</dimen>
+    <dimen name="progress_height_thin">6dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="text_body">13sp</dimen>
+    <dimen name="text_body_large">16sp</dimen>
+    <dimen name="text_caption">11sp</dimen>
+    <dimen name="text_display_lg">48sp</dimen>
+    <dimen name="text_display_md">36sp</dimen>
+    <dimen name="text_display_sm">28sp</dimen>
+    <dimen name="text_headline">20sp</dimen>
+    <string name="action_settings">Ajustes</string>
+    <string name="action_toggle">Iniciar/Detener</string>
+    <string name="app_name">System Monitor</string>
+    <string name="notif_channel_desc">Monitoreo continuo de recursos del sistema</string>
+    <string name="notif_channel_name">Monitor del Sistema</string>
+    <string name="pref_boot_summary">Iniciar el monitoreo automáticamente al encender el dispositivo</string>
+    <string name="pref_boot_title">Iniciar al arrancar</string>
+    <string name="pref_interval_summary">Cada cuánto tiempo se actualiza la información</string>
+    <string name="pref_interval_title">Intervalo de muestreo</string>
+    <string name="pref_theme_title">Tema</string>
+    <string name="settings">Configuración</string>
+    <string name="tab_cpu">CPU</string>
+    <string name="tab_dashboard">Panel</string>
+    <string name="tab_disk">Disco</string>
+    <string name="tab_memory">RAM</string>
+    <string name="tab_network">Red</string>
+    <style name="TextAppearance.SystemMonitor" parent="TextAppearance.AppCompat"/>
+    <style name="TextAppearance.SystemMonitor.Body">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/on_surface_variant</item>
+    </style>
+    <style name="TextAppearance.SystemMonitor.BodyBold">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.SystemMonitor.Caption">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/on_surface_variant</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+    <style name="TextAppearance.SystemMonitor.Display" parent="TextAppearance.SystemMonitor"/>
+    <style name="TextAppearance.SystemMonitor.Display.CPU">
+        <item name="android:textSize">@dimen/text_display_lg</item>
+        <item name="android:textColor">@color/chart_cpu</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.SystemMonitor.Display.Disk">
+        <item name="android:textSize">@dimen/text_display_sm</item>
+        <item name="android:textColor">@color/chart_disk</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.SystemMonitor.Display.RAM">
+        <item name="android:textSize">@dimen/text_display_md</item>
+        <item name="android:textColor">@color/chart_ram</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.SystemMonitor.Headline">
+        <item name="android:textSize">@dimen/text_headline</item>
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.SystemMonitor.Speed" parent="TextAppearance.SystemMonitor"/>
+    <style name="TextAppearance.SystemMonitor.Speed.RX">
+        <item name="android:textSize">@dimen/text_headline</item>
+        <item name="android:textColor">@color/chart_rx</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.SystemMonitor.Speed.TX">
+        <item name="android:textSize">@dimen/text_headline</item>
+        <item name="android:textColor">@color/chart_tx</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.SystemMonitor" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOnError">@color/colorOnError</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Widget.SystemMonitor" parent="android:Widget"/>
+    <style name="Widget.SystemMonitor.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+    </style>
+    <style name="Widget.SystemMonitor.ProgressBar" parent="Widget.AppCompat.ProgressBar.Horizontal">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/progress_height_normal</item>
+        <item name="android:max">100</item>
+        <item name="android:progressBackgroundTint">@color/surface_variant</item>
+    </style>
+</resources>

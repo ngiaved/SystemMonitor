@@ -1,0 +1,3 @@
+com.systemmonitor.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

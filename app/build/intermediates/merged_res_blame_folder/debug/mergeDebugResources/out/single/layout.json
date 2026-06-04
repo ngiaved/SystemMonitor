@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.systemmonitor.app-mergeDebugResources-58:/layout/fragment_dashboard.xml",
+        "source": "com.systemmonitor.app-main-61:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.systemmonitor.app-mergeDebugResources-58:/layout/layout_card_chart.xml",
+        "source": "com.systemmonitor.app-main-61:/layout/layout_card_chart.xml"
+    },
+    {
+        "merged": "com.systemmonitor.app-mergeDebugResources-58:/layout/fragment_cpu.xml",
+        "source": "com.systemmonitor.app-main-61:/layout/fragment_cpu.xml"
+    },
+    {
+        "merged": "com.systemmonitor.app-mergeDebugResources-58:/layout/fragment_network.xml",
+        "source": "com.systemmonitor.app-main-61:/layout/fragment_network.xml"
+    },
+    {
+        "merged": "com.systemmonitor.app-mergeDebugResources-58:/layout/activity_main.xml",
+        "source": "com.systemmonitor.app-main-61:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.systemmonitor.app-mergeDebugResources-58:/layout/fragment_memory.xml",
+        "source": "com.systemmonitor.app-main-61:/layout/fragment_memory.xml"
+    },
+    {
+        "merged": "com.systemmonitor.app-mergeDebugResources-58:/layout/activity_settings.xml",
+        "source": "com.systemmonitor.app-main-61:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.systemmonitor.app-mergeDebugResources-58:/layout/item_stat_row.xml",
+        "source": "com.systemmonitor.app-main-61:/layout/item_stat_row.xml"
+    },
+    {
+        "merged": "com.systemmonitor.app-mergeDebugResources-58:/layout/fragment_disk.xml",
+        "source": "com.systemmonitor.app-main-61:/layout/fragment_disk.xml"
+    }
+]

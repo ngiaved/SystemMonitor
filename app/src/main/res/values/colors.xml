@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark background palette -->
+    <color name="background">#FF0D1117</color>
+    <color name="surface">#FF161B22</color>
+    <color name="surface_variant">#FF21262D</color>
+
+    <!-- Text -->
+    <color name="on_surface">#FFEAEEF4</color>
+    <color name="on_surface_variant">#FF8B949E</color>
+
+    <!-- Chart colors -->
+    <color name="chart_cpu">#FFFF7B72</color>   <!-- soft red -->
+    <color name="chart_ram">#FF79C0FF</color>   <!-- blue -->
+    <color name="chart_disk">#FFFFA657</color>  <!-- orange -->
+    <color name="chart_rx">#FF56D364</color>    <!-- green -->
+    <color name="chart_tx">#FFD2A8FF</color>    <!-- purple -->
+
+    <!-- Accent -->
+    <color name="accent_cyan">#FF58A6FF</color>
+    <color name="accent_green">#FF3FB950</color>
+
+    <!-- Usage level colors -->
+    <color name="usage_low">#FF3FB950</color>
+    <color name="usage_medium">#FFFFA657</color>
+    <color name="usage_high">#FFFF7B72</color>
+    <color name="usage_critical">#FFFF4444</color>
+
+    <!-- Toolbar / Status bar -->
+    <color name="colorPrimary">#FF161B22</color>
+    <color name="colorPrimaryVariant">#FF0D1117</color>
+    <color name="colorOnPrimary">#FFEAEEF4</color>
+    <color name="colorSecondary">#FF58A6FF</color>
+    <color name="colorOnSecondary">#FF0D1117</color>
+    <color name="colorSurface">#FF161B22</color>
+    <color name="colorOnSurface">#FFEAEEF4</color>
+    <color name="colorError">#FFFF4444</color>
+    <color name="colorOnError">#FFFFFFFF</color>
+</resources>

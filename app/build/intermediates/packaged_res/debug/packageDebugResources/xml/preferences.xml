@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="Monitoreo">
+
+        <ListPreference
+            android:key="sample_interval"
+            android:title="@string/pref_interval_title"
+            android:summary="@string/pref_interval_summary"
+            android:entries="@array/interval_entries"
+            android:entryValues="@array/interval_values"
+            android:defaultValue="2000" />
+
+        <SwitchPreferenceCompat
+            android:key="start_on_boot"
+            android:title="@string/pref_boot_title"
+            android:summary="@string/pref_boot_summary"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Sobre la aplicación">
+
+        <Preference
+            android:key="version"
+            android:title="Versión"
+            android:summary="1.0.0"
+            android:enabled="false" />
+
+        <Preference
+            android:key="apis"
+            android:title="APIs utilizadas"
+            android:summary="StatFs · ActivityManager · /proc/stat · TrafficStats"
+            android:enabled="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

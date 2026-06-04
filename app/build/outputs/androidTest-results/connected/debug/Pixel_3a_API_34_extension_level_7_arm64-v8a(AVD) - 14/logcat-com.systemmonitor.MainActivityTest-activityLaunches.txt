@@ -1,0 +1,109 @@
+06-04 14:51:41.459 21189 21208 I TestRunner: started: activityLaunches(com.systemmonitor.MainActivityTest)
+06-04 14:51:41.498 21189 21208 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+06-04 14:51:41.531   742   881 D SplashScreenView: Build android.window.SplashScreenView{997f42b V.E...... ......ID 0,0-0,0}
+06-04 14:51:41.531   742   881 D SplashScreenView: Icon: view: null drawable: null size: 0
+06-04 14:51:41.531   742   881 D SplashScreenView: Branding: view: android.view.View{65a4088 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+06-04 14:51:41.551   132   132 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+06-04 14:51:41.552 21229 21244 I Gralloc4: mapper 4.x is not supported
+06-04 14:51:41.575 21229 21244 E OpenGLRenderer: Unable to match the desired swap behavior.
+06-04 14:51:41.641   523   799 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10203 pid=0
+06-04 14:51:41.642   523   799 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10203 => denied (1616 us)
+06-04 14:51:41.643   523   799 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10203 pid=0
+06-04 14:51:41.643   523   799 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10203 => denied (217 us)
+06-04 14:51:41.647   523   799 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10203 pid=0
+06-04 14:51:41.651   523   799 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10203 => denied (4029 us)
+06-04 14:51:41.710 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@522255f in: PRE_ON_CREATE
+06-04 14:51:41.712 21189 21189 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+06-04 14:51:41.755   742   908 E OpenGLRenderer: Unable to match the desired swap behavior.
+06-04 14:51:41.758 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@522255f in: CREATED
+06-04 14:51:41.759 21189 21189 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.systemmonitor.ui.MainActivity@522255f
+06-04 14:51:41.798   742   908 D EGL_emulation: app_time_stats: avg=20.49ms min=0.64ms max=117.81ms count=42
+06-04 14:51:41.824 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@522255f in: STARTED
+06-04 14:51:41.824 21189 21189 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.systemmonitor.ui.MainActivity@522255f
+06-04 14:51:41.826 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@522255f in: RESUMED
+06-04 14:51:41.835 21189 21189 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.systemmonitor.ui.MainActivity@522255f
+06-04 14:51:41.937 21189 21211 E OpenGLRenderer: Unable to match the desired swap behavior.
+06-04 14:51:41.961   742   908 D EGL_emulation: app_time_stats: avg=213.42ms min=1.87ms max=1244.62ms count=8
+06-04 14:51:42.055  1525  2291 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+06-04 14:51:42.055  1525  2291 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+06-04 14:51:42.096  1525  2291 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+06-04 14:51:42.098  1525  2291 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+06-04 14:51:42.099  1525  2291 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+06-04 14:51:42.099  1525  2291 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+06-04 14:51:42.248   742   880 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@a20a27
+06-04 14:51:42.249   523  1579 W InputManager-JNI: Input channel object '7298da4 Splash Screen com.systemmonitor.debug.test (client)' was disposed without first being removed with the input manager!
+06-04 14:51:42.612 21189 21200 I OpenGLRenderer: Davey! duration=749ms; Flags=1, FrameTimelineVsyncId=232047, IntendedVsync=48196929587818, Vsync=48196979587816, InputEventId=0, HandleInputStart=48196981100299, AnimationStart=48196981101757, PerformTraversalsStart=48196981102716, DrawStart=48197526076549, FrameDeadline=48196946254484, FrameInterval=48196981085174, FrameStartTime=16666666, SyncQueued=48197619973216, SyncStart=48197631091591, IssueDrawCommandsStart=48197637228091, SwapBuffers=48197643728466, FrameCompleted=48197690495550, DequeueBufferDuration=4209, QueueBufferDuration=40237583, GpuCompleted=48197690444550, SwapBuffersCompleted=48197690495550, DisplayPresentTime=-70931689852654777, CommandSubmissionCompleted=48197643728466,
+06-04 14:51:42.633   523   542 W ziparchive: Unable to open '/data/app/~~rY5vrIrsv7lufA7F8hsr8w==/com.systemmonitor.debug-EQV5a92cHfPTS-tHBI1iJQ==/base.dm': No such file or directory
+06-04 14:51:42.658 21189 21189 I Choreographer: Skipped 44 frames!  The application may be doing too much work on its main thread.
+06-04 14:51:42.690   523   542 I ActivityTaskManager: Displayed com.systemmonitor.debug/com.systemmonitor.ui.MainActivity for user 0: +1s126ms
+06-04 14:51:42.691 14309 21103 I GmscoreIpa: Starting mediastore instant index [CONTEXT service_id=255 ]
+06-04 14:51:42.739   742   887 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+06-04 14:51:42.740   742   887 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+06-04 14:51:42.856 21189 21201 I OpenGLRenderer: Davey! duration=910ms; Flags=0, FrameTimelineVsyncId=232114, IntendedVsync=48196996254482, Vsync=48197729587786, InputEventId=0, HandleInputStart=48197745375508, AnimationStart=48197745377216, PerformTraversalsStart=48197745676841, DrawStart=48197753267050, FrameDeadline=48197712921120, FrameInterval=48197743999925, FrameStartTime=16666666, SyncQueued=48197859742341, SyncStart=48197859793841, IssueDrawCommandsStart=48197860212508, SwapBuffers=48197883883050, FrameCompleted=48197907189258, DequeueBufferDuration=3708, QueueBufferDuration=14998542, GpuCompleted=48197907148550, SwapBuffersCompleted=48197907189258, DisplayPresentTime=-70312308323771765, CommandSubmissionCompleted=48197883883050,
+06-04 14:51:42.862   742   908 D EGL_emulation: app_time_stats: avg=62.02ms min=0.51ms max=254.41ms count=17
+06-04 14:51:43.005   523  1430 I ImeTracker: com.systemmonitor.debug:dafaff4a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+06-04 14:51:43.050   523  1430 I ImeTracker: com.systemmonitor.debug:dafaff4a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+06-04 14:51:43.080   523   552 W system_server: Long monitor contention with owner binder:523_8 (804) at android.app.ContentProviderHolder com.android.server.am.ContentProviderHelper.getContentProviderImpl(android.app.IApplicationThread, java.lang.String, android.os.IBinder, int, java.lang.String, java.lang.String, boolean, int)(ContentProviderHelper.java:614) waiters=0 in boolean com.android.server.am.BroadcastQueueModernImpl.lambda$new$0(android.os.Message) for 111ms
+06-04 14:51:43.083  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+06-04 14:51:43.142  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+06-04 14:51:43.146  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.systemmonitor.debug fieldId=0 fieldName=null extras=null}, false)
+06-04 14:51:43.155   742   880 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@e9fa807
+06-04 14:51:43.156   523   804 W InputManager-JNI: Input channel object 'fcc4b2a Splash Screen com.systemmonitor.debug (client)' was disposed without first being removed with the input manager!
+06-04 14:51:43.177  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+06-04 14:51:43.183  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+06-04 14:51:43.210 21229 21229 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@d266059
+06-04 14:51:43.234   523   804 W InputManager-JNI: Input channel object 'fd1bfa5 com.systemmonitor.debug.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+06-04 14:51:43.346 21189 21189 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <2131296722/com.systemmonitor.debug:id/tabLayout>
+06-04 14:51:43.365 21189 21189 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <2131296816/com.systemmonitor.debug:id/viewPager>
+06-04 14:51:43.396   742   881 D SplashScreenView: Build android.window.SplashScreenView{3601973 V.E...... ......ID 0,0-0,0}
+06-04 14:51:43.396   742   881 D SplashScreenView: Icon: view: null drawable: null size: 0
+06-04 14:51:43.396   742   881 D SplashScreenView: Branding: view: android.view.View{99e1030 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+06-04 14:51:43.405 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@522255f in: PAUSED
+06-04 14:51:43.405 21189 21189 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.systemmonitor.ui.MainActivity@522255f
+06-04 14:51:43.427   374   374 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+06-04 14:51:43.464 21229 21244 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+06-04 14:51:43.467 21229 21244 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+06-04 14:51:43.468   742   908 D EGL_emulation: app_time_stats: avg=301.40ms min=55.41ms max=915.40ms count=5
+06-04 14:51:43.492 21229 21244 E OpenGLRenderer: Unable to match the desired swap behavior.
+06-04 14:51:43.526 19281 19333 D BtGatt.ScanManager: uid 10130 isForeground true scanMode -1
+06-04 14:51:43.535 19281 19333 D BtGatt.ScanManager: uid 10130 isForeground true scanMode 1
+06-04 14:51:43.584   742   908 E OpenGLRenderer: Unable to match the desired swap behavior.
+06-04 14:51:43.597 19281 19333 D BtGatt.ScanManager: uid 10130 isForeground true scanMode -1
+06-04 14:51:43.598 19281 19333 D BtGatt.ScanManager: uid 10130 isForeground true scanMode 1
+06-04 14:51:43.607  1580  2070 E OpenGLRenderer: Unable to match the desired swap behavior.
+06-04 14:51:43.616   523  1521 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+06-04 14:51:43.650  1017  1826 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=53, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@93a3535
+06-04 14:51:43.654  1525  1986 I AiAiEcho: Predicting[0]:
+06-04 14:51:43.656  1525  1986 I AiAiEcho: EchoTargets:
+06-04 14:51:43.656  1525  1986 I AiAiEcho: Filtered by AiAi flag check:
+06-04 14:51:43.656  1525  1986 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+06-04 14:51:43.659  1525  1986 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+06-04 14:51:43.675  1017  1658 E OpenGLRenderer: Unable to match the desired swap behavior.
+06-04 14:51:43.758 21189 21263 D ProfileInstaller: Installing profile for com.systemmonitor.debug
+06-04 14:51:43.836 21189 21211 D EGL_emulation: app_time_stats: avg=94.64ms min=15.31ms max=216.70ms count=12
+06-04 14:51:43.945  1580  1580 I A       : (REDACTED) Created gRPC endpoint for service %s
+06-04 14:51:43.989  1017  1107 W PackageManager: Failure retrieving resources for com.systemmonitor.debug: Drawable com.systemmonitor.debug:mipmap/ic_launcher_round with resource ID #0x7f0f0001
+06-04 14:51:44.154   523   719 I ImeTracker: com.google.android.apps.nexuslauncher:df8d2907: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+06-04 14:51:44.154   523   719 I ImeTracker: com.google.android.apps.nexuslauncher:df8d2907: onCancelled at PHASE_SERVER_SHOULD_HIDE
+06-04 14:51:44.156  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+06-04 14:51:44.161  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+06-04 14:51:44.162  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+06-04 14:51:44.162  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+06-04 14:51:44.165  1425  1425 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+06-04 14:51:44.230 19281 19333 D BtGatt.ScanManager: uid 10130 isForeground true scanMode -1
+06-04 14:51:44.230 19281 19333 D BtGatt.ScanManager: uid 10130 isForeground true scanMode 1
+06-04 14:51:44.314   742   880 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@d9d2b3a
+06-04 14:51:44.315   523   804 W InputManager-JNI: Input channel object '84c3ebc Splash Screen com.systemmonitor.debug.test (client)' was disposed without first being removed with the input manager!
+06-04 14:51:44.323   374   624 W VsyncModulator: setTransactionSchedule: Unexpected EarlyEnd
+06-04 14:51:44.443  1525  2291 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+06-04 14:51:44.464  1525  2291 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+06-04 14:51:44.510   742   908 D EGL_emulation: app_time_stats: avg=1040.13ms min=1040.13ms max=1040.13ms count=1
+06-04 14:51:44.582  1017  1017 D SearchTargetUtil:  query= size=0
+06-04 14:51:44.590 21229 21229 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@f934bef
+06-04 14:51:44.591   523   719 W InputManager-JNI: Input channel object 'fd631ea com.systemmonitor.debug.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+06-04 14:51:44.694 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@522255f in: STOPPED
+06-04 14:51:44.695 21189 21189 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.systemmonitor.ui.MainActivity@522255f
+06-04 14:51:44.701   742   887 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+06-04 14:51:44.702 21189 21189 D LifecycleMonitor: Lifecycle status change: com.systemmonitor.ui.MainActivity@522255f in: DESTROYED
+06-04 14:51:44.703 21189 21189 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+06-04 14:51:44.703 21189 21208 I TestRunner: finished: activityLaunches(com.systemmonitor.MainActivityTest)
